@@ -1,0 +1,81 @@
+AIR QUALITY INDEX ANALYSIS AND FORECASTING
+=================================================================
+
+1. PROJECT OVERVIEW
+---------------------------------------------
+This project focuses on analysing historical Air Quality Index (AQI) data of selected Indian cities.
+The objective is to understand air quality patterns, compare cities and prepare historical data for future AQI forecasting.
+
+2. DATASET SOURCE
+---------------------------------------------
+Dataset Name: India AQI Bulletins - 2015 to 2023
+Source: Zenodo
+DOI: 10.5281/zenodo.11146316
+Dataset URL: https://zenodo.org/records/11146316
+
+3. DATASET OVERVIEW
+---------------------------------------------
+Total records: 11657
+Total selected cities: 4
+First available date: 2015-05-01
+Last available date: 2023-12-31
+Selected cities: Bengaluru, Delhi, Kolkata, Mumbai
+
+4. DATASET COLUMNS
+---------------------------------------------
+date: Date of the AQI observation
+City: Name of the city
+No. Stations: Number of monitoring stations
+Air Quality: AQI category
+Index Value: Recorded AQI numerical value
+Prominent Pollutant: Reported prominent pollutant
+
+5. DATA CLEANING PROCESS
+---------------------------------------------
+1. Converted date column into datetime format.
+2. Preserved original station count column and created a separate cleaned numeric column.
+3. Standardized AQI category names.
+4. Standardized city names by removing extra spaces.
+5. Standardized OZONE naming to O3 in the cleaned prominent pollutant column.
+6. Selected Delhi, Mumbai, Kolkata and Bengaluru.
+7. Preserved original columns alongside cleaned columns.
+
+6. EXPLORATORY DATA ANALYSIS
+---------------------------------------------
+The project includes city-wise AQI statistics, AQI category distribution, monthly AQI trends and year-wise AQI trends.
+
+7. DATA VISUALIZATION
+---------------------------------------------
+Five visualizations were created:
+1. City-wise average AQI bar chart.
+2. Overall AQI category pie chart.
+3. City-wise AQI category comparison.
+4. Monthly AQI trend line chart.
+5. Year-wise AQI trend line chart.
+
+8. DATASET LIMITATIONS
+---------------------------------------------
+The dataset contains city-level AQI bulletin records and prominent pollutant labels.
+It does not provide individual numeric pollutant concentration measurements such as PM2.5, PM10, NO2 or SO2 in the selected dataset.
+Therefore, pollutant concentration analysis cannot be performed using this dataset alone.
+Some city-date observations are missing, so the dataset does not represent a perfectly continuous daily series.
+
+9. FUTURE SCOPE
+---------------------------------------------
+1. Apply time-series forecasting models such as ARIMA and Prophet.
+2. Compare forecasting performance using MAE and RMSE.
+3. Develop an interactive AQI dashboard.
+4. Integrate verified pollutant concentration data in future research.
+5. Provide data-driven air quality insights.
+
+10. TECHNOLOGIES USED
+---------------------------------------------
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+VS Code
+
+=================================================================
+END OF PROJECT DOCUMENTATION

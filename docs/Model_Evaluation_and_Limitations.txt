@@ -1,0 +1,69 @@
+===========================================================================
+AQI FORECASTING - MODEL EVALUATION AND LIMITATIONS REPORT
+===========================================================================
+
+1. PROJECT OVERVIEW
+This project analyzes historical monthly AQI data for Delhi, Mumbai, Kolkata and Bengaluru.
+The historical dataset covers May 2015 to December 2023.
+ARIMA and Prophet models were evaluated using chronological train-test splits.
+Prophet was retrained using all available valid historical observations to generate forecasts for 2024-2028.
+
+2. MODEL PERFORMANCE COMPARISON
+     City  MAE_ARIMA  MAE_Prophet  RMSE_ARIMA  RMSE_Prophet  MAPE_Percent_ARIMA  MAPE_Percent_Prophet Better_Model
+    Delhi      77.52        26.81       91.03         35.59               53.17                 14.06      Prophet
+   Mumbai      63.00        15.57       71.93         20.98               80.22                 12.49      Prophet
+  Kolkata      68.95        20.53       95.30         25.54               50.07                 24.95      Prophet
+Bengaluru      29.68        11.90       33.23         14.37               47.18                 16.96      Prophet
+
+3. SELECTED MODEL
+Prophet was selected for all four cities because it achieved lower MAE and RMSE than the ARIMA baseline on the held-out test periods.
+This selection is based on the evaluated test period and does not guarantee better performance in every future period.
+
+4. ANNUAL AQI FORECASTS
+     City  Historical_Observations  Forecast_Months  2027_Average_AQI  2028_Average_AQI
+    Delhi                      104               60            194.15            192.22
+   Mumbai                      101               60            128.88            128.96
+  Kolkata                       85               60             90.33             85.10
+Bengaluru                      104               60             66.12             67.85
+
+5. FORECAST UNCERTAINTY - 2027 AND 2028
+     City  Year  Average_Predicted_AQI  Average_Lower_95_CI  Average_Upper_95_CI  Average_Interval_Width
+    Delhi  2027                 194.15               144.98               242.84                   97.86
+    Delhi  2028                 192.22               142.32               241.59                   99.27
+   Mumbai  2027                 128.88               100.04               158.78                   58.74
+   Mumbai  2028                 128.96                99.64               158.73                   59.09
+  Kolkata  2027                  90.33                38.39               140.46                  102.07
+  Kolkata  2028                  85.10                31.52               137.14                  105.63
+Bengaluru  2027                  66.12                41.10                90.59                   49.50
+Bengaluru  2028                  67.85                42.59                92.60                   50.01
+
+6. KEY FINDINGS
+- Prophet achieved lower MAE and RMSE for all four cities in the selected test period.
+- Bengaluru showed the lowest average forecast interval width among the four cities.
+- Kolkata showed the widest forecast intervals, indicating greater model uncertainty.
+- Delhi's projected annual average AQI remained comparatively high in 2027 and 2028.
+
+7. PROJECT LIMITATIONS
+1. Historical source data ends in December 2023.
+2. Predictions for 2024-2028 are model estimates, not actual observed AQI values.
+3. Long-range forecasts are subject to substantial uncertainty and changes in environmental conditions.
+4. The dataset contains city-level AQI values and prominent pollutant labels, not numerical pollutant concentration readings.
+5. Five Kolkata monthly observations were missing and were excluded from model fitting.
+6. The evaluation used one chronological train-test split. Additional rolling-origin validation would strengthen the results.
+7. Prophet prediction intervals are model-based uncertainty estimates, not guaranteed confidence limits for actual future AQI.
+8. AQI forecasts do not establish the causes of future pollution changes or prove the effectiveness of environmental policies.
+
+8. FUTURE IMPROVEMENTS
+- Collect verified AQI observations for 2024-2026 for retrospective forecast validation.
+- Perform rolling-origin time-series cross-validation.
+- Explore additional forecasting models and parameter tuning.
+- Integrate numerical pollutant concentration data from verified monitoring sources.
+- Update models as new observations become available.
+
+9. CONCLUSION
+The project successfully developed a city-wise AQI forecasting workflow using ARIMA and Prophet, evaluated their baseline performance, and generated long-range monthly AQI projections for four major Indian cities.
+The forecasts should be interpreted as exploratory model projections rather than guaranteed future air-quality outcomes.
+
+===========================================================================
+END OF MODEL EVALUATION REPORT
+===========================================================================

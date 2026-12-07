@@ -1,0 +1,5 @@
+City,Total_Months,Training_Months,Testing_Months,Train_Start,Train_End,Test_Start,Test_End,Missing_Train_AQI,Missing_Test_AQI
+Delhi,104,83,21,2015-05-01,2022-03-01,2022-04-01,2023-12-01,0,0
+Mumbai,101,80,21,2015-08-01,2022-03-01,2022-04-01,2023-12-01,0,0
+Kolkata,90,72,18,2016-07-01,2022-06-01,2022-07-01,2023-12-01,5,0
+Bengaluru,104,83,21,2015-05-01,2022-03-01,2022-04-01,2023-12-01,0,0

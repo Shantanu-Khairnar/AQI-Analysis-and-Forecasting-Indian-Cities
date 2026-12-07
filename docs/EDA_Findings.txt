@@ -1,0 +1,99 @@
+AIR QUALITY INDEX ANALYSIS
+EDA FINDINGS AND INSIGHTS
+=======================================================
+
+1. DATASET OVERVIEW
+----------------------------------------
+Total records: 11657
+Cities analysed: Bengaluru, Delhi, Kolkata, Mumbai
+Date range: 2015-05-01 to 2023-12-31
+
+2. CITY-WISE AQI STATISTICS
+----------------------------------------
+              Average_AQI  Minimum_AQI  Maximum_AQI
+City Cleaned                                       
+Bengaluru           75.42           19          266
+Delhi              217.14           41          497
+Kolkata            116.46           22          419
+Mumbai             108.16           23          500
+
+3. CITY COMPARISON
+----------------------------------------
+Highest average AQI: Delhi (217.14)
+Lowest average AQI: Bengaluru (75.42)
+
+4. AQI CATEGORY DISTRIBUTION
+----------------------------------------
+Air Quality Cleaned
+Satisfactory    4495
+Moderate        3168
+Good            1629
+Poor            1494
+Very Poor        716
+Severe           155
+
+Most frequent AQI category: Satisfactory
+Share of most frequent category: 38.56%
+
+5. MONTH-WISE AQI ANALYSIS
+----------------------------------------
+Month
+1     206.294245
+2     172.746683
+3     138.959739
+4     120.978723
+5     109.217523
+6      90.328025
+7      69.005061
+8      68.123327
+9      74.723671
+10    133.756964
+11    189.343000
+12    203.977143
+
+Highest average AQI month: January (206.29)
+
+6. YEAR-WISE AQI ANALYSIS
+----------------------------------------
+ Year City Cleaned  Index Value
+ 2015    Bengaluru        70.48
+ 2015        Delhi       229.55
+ 2015       Mumbai       110.22
+ 2016    Bengaluru        91.43
+ 2016        Delhi       256.37
+ 2016      Kolkata        94.94
+ 2016       Mumbai        93.84
+ 2017    Bengaluru        68.82
+ 2017        Delhi       227.48
+ 2017      Kolkata       103.90
+ 2017       Mumbai       107.46
+ 2018    Bengaluru        80.29
+ 2018        Delhi       225.41
+ 2018      Kolkata       133.96
+ 2018       Mumbai       112.37
+ 2019    Bengaluru        81.88
+ 2019        Delhi       214.62
+ 2019      Kolkata       136.50
+ 2019       Mumbai       102.66
+ 2020    Bengaluru        64.54
+ 2020        Delhi       185.14
+ 2020      Kolkata       111.22
+ 2020       Mumbai        94.68
+ 2021    Bengaluru        69.58
+ 2021        Delhi       208.58
+ 2021      Kolkata       123.65
+ 2021       Mumbai       112.18
+ 2022    Bengaluru        78.12
+ 2022        Delhi       209.19
+ 2022      Kolkata       112.98
+ 2022       Mumbai       120.52
+ 2023    Bengaluru        72.59
+ 2023        Delhi       203.63
+ 2023      Kolkata       105.05
+ 2023       Mumbai       119.82
+
+7. PROJECT OBSERVATIONS
+----------------------------------------
+The above findings are based on historical AQI records for the four selected Indian cities.
+These are descriptive observations and do not establish the causes of AQI changes.
+Monthly averages combine observations across all available years; they should not be interpreted as a single-year trend.
